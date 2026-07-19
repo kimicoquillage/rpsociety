@@ -1,3 +1,6 @@
+.cv{
+      font-family: "Kode Mono", monospace;
+}
 .header{
     font-family: "Kode Mono", monospace;
     position:relative;
@@ -29,23 +32,23 @@
 .title span:nth-of-type(2){
     font-size:38px;
 }
-.contact {
+.contact{
     font-size:18px;
     line-height: 1.5;
 }
 .contact i{
     width:25px;
 }
-.container {
+.container{
     display: flex;
     width: 800px;
 }
-.colonne:first-child {
+.colonne:first-child{
     flex: 1;
     background-color:#F2F2F2;
     border-radius: 0 0 0 10px;
 }
-.colonne {
+.colonne{
     flex: 2;
     background-color:#F7F7F7;
     display: flex;
@@ -55,7 +58,7 @@
     gap: 10px;
     border-radius: 0 0 10px 0;
 }
-.photo {
+.photo{
     margin-left:auto;
     margin-right:auto;
     width: 200px;
